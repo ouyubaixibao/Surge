@@ -11,7 +11,7 @@
   `https://raw.githubusercontent.com/ouyubaixibao/Surge/main/kfc-adblock.sgmodule`
 
 ### 美团外卖去广告
-移除开屏广告、首页弹窗/二楼/搜索轮播/角标/信息流广告与运营卡、必点榜横幅、搜索热榜、频道页/闪购页/买药页/神抢手/订单详情页广告与推荐、我的页神券与食安横幅及底部猜你喜欢，并提供底栏神券与我的页模块独立开关。原作者：杏九（[xingjiu29/Meituan-Waimai](https://github.com/xingjiu29/Meituan-Waimai)），本仓库为镜像收录，脚本仍引用原仓库。
+移除开屏广告、首页弹窗/二楼/搜索轮播/角标/信息流广告与运营卡、必点榜横幅、搜索热榜、频道页/闪购页/买药页/神抢手/订单详情页广告与推荐、我的页神券与食安横幅及底部猜你喜欢，并提供底栏神券与我的页模块独立开关。
 
 - 安装链接：
   `https://raw.githubusercontent.com/ouyubaixibao/Surge/main/meituan-waimai.sgmodule`
