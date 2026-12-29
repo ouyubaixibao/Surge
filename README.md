@@ -56,3 +56,9 @@
 - Surge `[Rule]` 引用示例（将 `Proxy` 替换为你的策略组名）：
   `RULE-SET,https://raw.githubusercontent.com/ouyubaixibao/Surge/main/Muse.list,Proxy,update-interval=86400`
 
+### HTTPDNS拦截器（淘宝放行版）(httpdns-blocker.sgmodule)
+拦截各 App 的 HTTPDNS（去广告模块的前提），唯独放行阿里 httpdns.alicdn.com，避免淘宝页面卡住。
+
+- 模块链接：
+  `https://raw.githubusercontent.com/ouyubaixibao/Surge/main/httpdns-blocker.sgmodule`
+
