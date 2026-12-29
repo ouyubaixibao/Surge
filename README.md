@@ -49,7 +49,7 @@
   `RULE-SET,https://raw.githubusercontent.com/ouyubaixibao/Surge/main/NodeSeek.list,Proxy,update-interval=86400`
 
 ### Muse（Meta AI）分流（Muse.list）
-收录 Muse 相关域名（`muse.ai`、`meta.ai`、`metaaivm.com`、`meta.com`），建议走美国节点（香港等不支持地区会隐藏部分功能）。
+收录 Muse 相关域名及 Meta 共享 CDN（`muse.ai`、`meta.ai`、`metaaivm.com`、`meta.com`、`facebook.com`、`fbcdn.net`、`cdninstagram.com`），建议走美国节点（香港等不支持地区会隐藏部分功能）。
 
 - 规则集链接：
   `https://raw.githubusercontent.com/ouyubaixibao/Surge/main/Muse.list`
