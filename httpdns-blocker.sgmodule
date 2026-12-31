@@ -9,6 +9,8 @@
 #!date=2026-03-01 23:16:49
 
 [Rule]
+DOMAIN-SUFFIX,xiaojukeji.com,DIRECT,extended-matching
+DOMAIN-SUFFIX,udache.com,DIRECT,extended-matching
 AND,((DOMAIN-KEYWORD,httpdns,extended-matching),(NOT,((DOMAIN-SUFFIX,alicdn.com,extended-matching)))),REJECT,pre-matching
 AND,((DOMAIN-KEYWORD,httpsdns,extended-matching),(NOT,((DOMAIN-SUFFIX,alicdn.com,extended-matching)))),REJECT,pre-matching
 USER-AGENT,"httpdns*",REJECT
@@ -140,7 +142,6 @@ URL-REGEX,"^http:\/\/api\.weibo\.cn\/httpdns\/config",REJECT,extended-matching
 URL-REGEX,"^http:\/\/103\.41\.167\.237\/v2\/resolv",REJECT,extended-matching
 IP-CIDR,118.89.204.198/23,REJECT,no-resolve,pre-matching
 IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,REJECT,no-resolve,pre-matching
-DOMAIN,hd.xiaojukeji.com,REJECT,extended-matching,pre-matching
 DOMAIN,httpdns.zybang.com,REJECT,extended-matching,pre-matching
 DOMAIN,serveraddr.service.kugou.com,REJECT,extended-matching,pre-matching
 DOMAIN,twns.p2ptun.qq.com,REJECT,extended-matching,pre-matching
